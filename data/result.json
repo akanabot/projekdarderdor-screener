@@ -6108,6 +6108,15 @@
         "total_passed": 0
       },
       "results": []
+    },
+    {
+      "date": "2026-12-25",
+      "metadata": {
+        "generated_at": "2026-12-25T22:00:23+07:00",
+        "status": "partial",
+        "total_passed": 0
+      },
+      "results": []
     }
   ]
 }
